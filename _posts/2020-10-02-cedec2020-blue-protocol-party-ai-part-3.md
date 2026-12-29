@@ -1,5 +1,8 @@
 ---
-layout: single
+conference: CEDEC 2020
+series: Group coordination AI in Blue Protocol
+part: 3
+short_title: Character AI
 title:  "[CEDEC 2020] Group Coordination AI Supporting the Party Battles of Blue Protocol - Character AI"
 date:   2020-10-2 10:00:00 +0900
 tags: [game-ai, cedec-2020, session-summary, character-ai, coordination]
@@ -10,6 +13,7 @@ Part 3 of this series describes the bits of the Character AI system relevant to 
 
 Original title: 『BLUE PROTOCOLのパーティバトルを支える集団制御AI』 by 長谷 洋平（株式会社バンダイナムコスタジオ）
 [Presentation slides on CEDEC Digital Library (signup required, free)](https://cedil.cesa.or.jp/cedil_sessions/view/2271)
+{: .credit}
 
 ---
 

@@ -17,3 +17,11 @@ Preserve the site's build and publication contracts. Never report unexecuted
 checks as successful or remove necessary validation to improve a timing metric.
 Keep private account details, other private repositories, credentials and private
 data out of public policy, logs, caches and artifacts.
+
+## Publishing
+
+Follow README.md for paths, metadata and preview commands. Preserve the author's
+wording unless editing was requested. Never push private drafts or preview
+fixtures to this public repository. Keep published URLs stable and verify the
+archive, feed and sitemap after content changes. Open a PR for review and leave
+merging to the author unless explicitly instructed otherwise.

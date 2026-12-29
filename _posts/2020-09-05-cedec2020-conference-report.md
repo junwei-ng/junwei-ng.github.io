@@ -1,5 +1,7 @@
 ---
-layout: single
+conference: CEDEC 2020
+overview: true
+short_title: Conference overview
 title:  "[CEDEC 2020] Conference Report"
 date:   2020-09-05 10:00:00 +0900
 tags: [game-ai, cedec-2020]

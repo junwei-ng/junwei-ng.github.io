@@ -1,5 +1,7 @@
 ---
-layout: single
+conference: CEDEC 2020
+short_title: Game AI in the table tennis robot Forpheus
+speaker: Youichiro Miyake, Yuta Mizuno, Masamune Nakayama & Kensuke Fujita
 title:  "[CEDEC 2020] Mini-summary: Applying Game AI Technology to the Table Tennis Robot Forpheus"
 date:   2020-09-20 10:00:00 +0900
 tags: [game-ai, cedec-2020, session-summary-mini, meta-ai, robots]
@@ -11,6 +13,7 @@ This session goes into the tech behind [Omron's table tennis-playing robot Forph
 Four speakers -- Youichiro Miyake and Yuta Mizuno from Square Enix, Masamune Nakayama from Omron, and Kensuke Fujita from Loftwork -- jointly present this session. This article mainly summarises the hardware and software tech in Forpheus, as covered by Omron's Nakayama and Square Enix's Mizuno.
 
 Original title: 『卓球ロボット「フォルフェウス」におけるゲームAI技術の応用』 by 三宅　陽一郎（株式会社スクウェア・エニックス）、中山　雅宗（オムロン株式会社）、藤田　健介（株式会社ロフトワーク）、水野　勇太（株式会社 スクウェア・エニックス）
+{: .credit}
 
 ---
 

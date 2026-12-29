@@ -1,5 +1,6 @@
 ---
 title: Category Archive
-layout: categories
+layout: archive
+archive: categories
 permalink: /categories/
 ---
