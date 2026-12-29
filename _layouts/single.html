@@ -13,6 +13,7 @@ layout: default
     <p class="series">{{ page.series | escape }} &nbsp; / &nbsp; Part {{ page.part }} of {{ parts.size }}</p>
   {% endif %}
   <h1>{{ page.short_title | default: page.title | escape }}</h1>
+  {% if page.subtitle %}<p class="subtitle">{{ page.subtitle | escape }}</p>{% endif %}
   {{ content }}
   {% if page.tags.size > 0 %}
     <div class="meta">

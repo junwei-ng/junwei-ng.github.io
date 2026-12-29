@@ -80,6 +80,7 @@ small { display: block; font-size: 13px; margin-top: 2px; }
 article { font: 18px/1.72 var(--serif); }
 .series { margin: 10px 0 0; color: var(--accent); font: 15px/1.6 var(--sans); }
 h1 { font: 39px/1.17 var(--serif); letter-spacing: -.04em; margin: 12px 0 22px; }
+.subtitle { color: var(--muted); font: italic 1.15em/1.45 var(--serif); margin: -.5em 0 1.5em; text-wrap: pretty; }
 article :is(h2,h3,h4) { font: 700 23px/1.3 var(--serif); margin: 1.7em 0 .6em; letter-spacing: -.03em; }
 article h2 { font-size: 28px; }
 article h4 { font-size: 19px; }
