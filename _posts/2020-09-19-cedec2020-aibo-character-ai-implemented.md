@@ -1,5 +1,7 @@
 ---
-layout: single
+conference: CEDEC 2020
+short_title: How aibo’s character AI works
+speaker: Yoshihide Fujimoto · Sony
 title:  "[CEDEC 2020] Mini-summary: How is the aibo's character AI implemented?"
 date:   2020-09-19 10:00:00 +0900
 tags: [game-ai, cedec-2020, session-summary-mini, robots, behavior-trees]
@@ -9,6 +11,7 @@ categories: [conference-reports]
 [Sony's robot pet *aibo*](https://aibo.sony.jp/) has come a long way from [its original 1999 incarnation](https://www.sony.co.jp/SonyInfo/design/gallery/ERS-110/). Sony engineer and aibo evangelist Yoshihide Fujimoto describes the design and tech in the 2018 aibo.
 
 Original title: 『aiboのキャラクタAIを如何にして実現したのか？』 by 藤本 吉秀（ソニー株式会社）
+{: .credit}
 
 ---
 

@@ -1,7 +1,46 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
-layout: home
-author_profile: true
+layout: default
 ---
+<p class="intro">I’m a game developer based in Tokyo. I write about making games, with a particular interest in character AI.</p>
+
+{% assign writing = site.categories.writing %}
+{% if writing.size > 0 %}
+  <h2>Writing</h2>
+  {% for post in writing %}
+    <div class="entry">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+      <a href="{{ post.url }}">{{ post.title | escape }}</a>
+    </div>
+  {% endfor %}
+{% endif %}
+
+<h2>Conference reports</h2>
+<p class="note">English summaries of talks from Japan’s game development conferences.</p>
+{% assign events = site.categories.conference-reports | group_by: "conference" %}
+{% for event in events %}
+  <div class="entry">
+    <span class="meta">{{ event.name | escape }}</span>
+    <div>
+      {% for post in event.items %}
+        {% if post.overview %}
+          <a href="{{ post.url }}">{{ post.short_title | default: post.title | escape }}</a>
+        {% endif %}
+      {% endfor %}
+      {% for post in event.items %}
+        {% if post.overview or post.part > 1 %}{% continue %}{% endif %}
+        <div class="block">
+          <a href="{{ post.url }}">{{ post.series | default: post.short_title | default: post.title | escape }}</a>
+          {% if post.speaker %}<small>{{ post.speaker | escape }}</small>{% endif %}
+          {% if post.series %}
+            {% assign parts = event.items | where: "series", post.series | sort: "part" %}
+            <ol>
+              {% for chapter in parts %}
+                <li><a href="{{ chapter.url }}">{{ chapter.short_title | default: chapter.title | escape }}</a></li>
+              {% endfor %}
+            </ol>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+{% endfor %}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% feed_meta %}
+  <script>
+    try {
+      const theme = localStorage.getItem('theme');
+      if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header>
+    <a href="/">{{ site.author }}</a>
+    <nav>
+      <a href="/">Writing</a>
+      <a href="/about/">About</a>
+      <a href="/feed.xml">RSS</a>
+      <button type="button" hidden></button>
+    </nav>
+  </header>
+  <script>
+    const root = document.documentElement;
+    const button = document.querySelector('header button');
+    const system = matchMedia('(prefers-color-scheme: dark)');
+    function updateButton() {
+      const current = root.dataset.theme || (system.matches ? 'dark' : 'light');
+      button.textContent = current === 'dark' ? 'Light' : 'Dark';
+    }
+    button.onclick = () => {
+      root.dataset.theme = button.textContent.toLowerCase();
+      try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+      updateButton();
+    };
+    updateButton();
+    button.hidden = false;
+    system.addEventListener('change', updateButton);
+  </script>
+  <main>{{ content }}</main>
+  <footer>© {{ site.author }} <a href="https://www.linkedin.com/in/junwei-ng">LinkedIn ↗</a></footer>
+</body>
+</html>

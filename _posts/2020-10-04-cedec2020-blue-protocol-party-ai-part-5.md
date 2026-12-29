@@ -1,5 +1,8 @@
 ---
-layout: single
+conference: CEDEC 2020
+series: Group coordination AI in Blue Protocol
+part: 5
+short_title: Inter-agent communication
 title:  "[CEDEC 2020] Group Coordination AI Supporting the Party Battles of Blue Protocol - Inter-agent Communication"
 date:   2020-10-4 10:00:00 +0900
 tags: [game-ai, cedec-2020, session-summary, character-ai, coordination]
@@ -10,6 +13,7 @@ Part 5 and the final part of this series describes one lesser-known technique *B
 
 Original title: 『BLUE PROTOCOLのパーティバトルを支える集団制御AI』 by 長谷 洋平（株式会社バンダイナムコスタジオ）
 [Presentation slides on CEDEC Digital Library (signup required, free)](https://cedil.cesa.or.jp/cedil_sessions/view/2271)
+{: .credit}
 
 ---
 

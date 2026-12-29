@@ -1,5 +1,6 @@
 ---
 title: Tag Archive
-layout: tags
+layout: archive
+archive: tags
 permalink: /tags/
 ---
