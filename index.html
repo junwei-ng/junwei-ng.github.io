@@ -9,7 +9,10 @@ layout: default
   {% for post in writing %}
     <div class="entry">
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
-      <a href="{{ post.url }}">{{ post.title | escape }}</a>
+      <div>
+        <a href="{{ post.url }}">{{ post.title | escape }}</a>
+        {% if post.subtitle %}<small>{{ post.subtitle | escape }}</small>{% endif %}
+      </div>
     </div>
   {% endfor %}
 {% endif %}
