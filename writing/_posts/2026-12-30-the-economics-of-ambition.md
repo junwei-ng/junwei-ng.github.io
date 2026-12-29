@@ -3,10 +3,6 @@ title: "The Economics of Ambition"
 subtitle: "What happens when implementing an idea becomes cheaper than getting permission to implement it?"
 description: >-
   If AI allows you to finish the work you were assigned on Monday by Tuesday, who gets to decide what you do on Wednesday morning?
-
-  I've spent the past couple of months experimenting with AI-assisted game development in my spare time. It's changed my thinking about what individual developers can accomplish, what remains difficult about making good games, and how we organize game development teams.
-
-  Some thoughts to close out 2026.
 ---
 
 I've been playing around with ChatGPT and Claude in my personal time for game development over the past couple of months. The end of the year seems like a good time to summarize my thoughts. I've come to two conclusions for 2026:
