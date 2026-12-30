@@ -1,10 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{ page.lang | default: 'en' | escape }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
   {% feed_meta %}
+  {% if page.translation_of %}
+    {% assign english = page.translation_of %}
+    {% assign japanese = page.url %}
+  {% else %}
+    {% assign english = page.url %}
+    {% assign translation = site.pages | where: "translation_of", page.url | first %}
+    {% assign japanese = translation.url %}
+  {% endif %}
+  {% if japanese %}
+    <link rel="alternate" hreflang="en" href="{{ english | absolute_url }}">
+    <link rel="alternate" hreflang="ja" href="{{ japanese | absolute_url }}">
+  {% endif %}
   <script>
     try {
       const theme = localStorage.getItem('theme');
@@ -14,7 +26,7 @@
   <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-  <header>
+  <header lang="en">
     <a href="/">{{ site.author }}</a>
     <nav>
       <a href="/">Writing</a>

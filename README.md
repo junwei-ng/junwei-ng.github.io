@@ -24,6 +24,14 @@ unset so the folder supplies the writing category. Jekyll generates
 Keep the filename stable when editing. A future date requires a fresh build
 when the post becomes due.
 
+## Add a Japanese translation
+
+Create `_pages/ja/your-slug.md` with `layout: single`, `lang: ja`, a date,
+Japanese title, subtitle and description. Set `translation_of: /writing/your-slug/`
+and `permalink: /ja/writing/your-slug/`. The homepage groups both links under
+the English date. Each article links to its counterpart and has its own
+canonical URL and sitemap entry. Only the English post enters the Atom feed.
+
 ## Publish a conference report
 
 Use the same filename pattern in `_posts/`. Add the following fields alongside

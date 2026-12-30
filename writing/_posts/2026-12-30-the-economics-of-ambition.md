@@ -7,7 +7,7 @@ description: >-
 
 I've been playing around with ChatGPT and Claude in my personal time for game development over the past couple of months. The end of the year seems like a good time to summarize my thoughts. I've come to two conclusions for 2026:
 
-Firstly, current frontier models are extremely capable and competent. I've been using AI for programming for a couple of years now. At the start of the year I was still skeptical of the code generated, looking through the details and finding issues because the code didn't fit how I would write it. Now I find myself leaving AI to handle the code, focusing my own engineering efforts on getting AI to consistently produce robust code and catching dubious architectural decisions early.
+Firstly, current frontier models are extremely capable. I've been using AI for programming for a couple of years now. At the start of the year I was still skeptical of the code generated, looking through the details and finding issues because the code didn't fit how I would write it. Now I find myself leaving AI to handle the code, focusing my own engineering efforts on getting AI to consistently produce robust code and catching dubious architectural decisions early.
 
 Secondly, it follows from that delegation that the things only humans can do increasingly become the bottleneck in the game development process. AI cannot know what you are trying to make or judge what feels wrong, and your attention and decision-making throughput are necessarily limited.
 
@@ -33,7 +33,9 @@ Furthermore, implementation being cheap doesn't mean making a quality game is ea
 
 This means the hard constraint shifts from human implementation to human judgment. Even if the time needed for the playtest, feedback, and fix loop is substantially decreased through improvements in technology and tooling, a 10-hour game still needs 10 hours to play through just once. AI is very good at verifying the game functions technically; AI cannot check whether the game is worth playing.
 
-Assessing if the mechanics are easy enough to understand, testing if the systems are deep enough, checking that the pacing of the narrative beats provides the right amount of emotional investment and catharsis, making sure the swing of a weapon conveys enough weight and power are just some of the things that require human attention and time.
+A multitude of things in game development require human attention and time. Are the systems deep enough to sustain the player's interest over the entire game? Is the pacing of the narrative beats just right for emotional investment and catharsis? Does a weapon feel heavy when swung, and powerful when it connects? Does the level design help or hinder the intended experience?
+
+Future AI models may be able to point these issues out and help fix them, but there is no single correct answer; the developer still needs to decide which direction to take, and AI can never substitute for their intent.
 
 The cool stuff being shown hours or days after a new model releases is essentially tech demos and toys; it still takes time to make a good game. My frozen solid take is that next year we will see the release of multiple well-received "non-slop" heavily AI-assisted games made by developers who care about their vision.
 
@@ -49,7 +51,7 @@ At any given point in time, how many of those 500 people are making progress on 
 
 When human judgment is the bottleneck, the creative output of a team becomes much more closely related to the number of people empowered to exercise that judgment. Giving developers more powerful tools without giving them greater autonomy may have surprisingly little effect on what a team can produce. On the flip side, a team where everyone has full creative autonomy but poor creative direction will be remarkably fast at making a game nobody wants to play.
 
-I suspect taking full advantage of AI will require a fundamental rethink of how game development teams are organized, from who holds creative authority to how projects are staffed and budgeted. I don't know how to organize hundreds of people so they are not bottlenecked by creative judgment and still end up with one coherent game.
+Taking full advantage of AI will likely require a fundamental rethink of how game development teams are organized, from who holds creative authority to how projects are staffed and budgeted. I don't know how to organize hundreds of people so they are not bottlenecked by creative judgment and still end up with one coherent game.
 
 But I think that's the problem to solve.
 

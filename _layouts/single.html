@@ -4,7 +4,14 @@ layout: default
 <article>
   {% if page.date %}
     <div class="meta">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      {% if page.translation_of %}
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y年%-m月%-d日" }}</time>
+        · <a lang="en" hreflang="en" href="{{ page.translation_of }}">English</a>
+      {% else %}
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+        {% assign translation = site.pages | where: "translation_of", page.url | first %}
+        {% if translation %} · <a lang="ja" hreflang="ja" href="{{ translation.url }}">日本語</a>{% endif %}
+      {% endif %}
       {% if page.conference %} · {{ page.conference | escape }} report{% endif %}
     </div>
   {% endif %}

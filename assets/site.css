@@ -68,6 +68,10 @@ main > h2 {
   font: 18px/1.45 var(--serif);
 }
 .entry + .entry { margin-top: 10px; }
+.translation { margin-top: 12px; }
+:lang(ja) { line-break: strict; }
+article:lang(ja) { line-height: 1.9; }
+article:lang(ja) .subtitle { font-style: normal; line-height: 1.65; }
 .entry time, .note, .meta, small { font: 14px/1.55 var(--sans); color: var(--muted); }
 small { display: block; font-size: 13px; margin-top: 2px; }
 .note { margin: 0 0 16px; }
