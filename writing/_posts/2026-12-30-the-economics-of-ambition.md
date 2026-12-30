@@ -25,7 +25,7 @@ I was building a simulation game and experimented with making it playable withou
 
 ## The economics of judgment
 
-So where are all the AI-supercharged games of the year if implementation time has been cut so much?
+So where are all the AI-supercharged Games of the Year if implementation time has been cut so much?
 
 Figuring out what to build still takes time. Nobody has a complete picture of an entire game on day 1, and even if they did that vision can change dramatically through iteration, implementation, and experimentation. **AI can't decide what you want to create.**
 
