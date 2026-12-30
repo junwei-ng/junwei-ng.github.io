@@ -9,7 +9,17 @@ layout: default
   {% for post in writing %}
     <div class="entry">
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
-      <a href="{{ post.url }}">{{ post.title | escape }}</a>
+      <div>
+        <a href="{{ post.url }}">{{ post.title | escape }}</a>
+        {% if post.subtitle %}<small>{{ post.subtitle | escape }}</small>{% endif %}
+        {% assign translation = site.pages | where: "translation_of", post.url | first %}
+        {% if translation %}
+          <div class="translation" lang="ja">
+            <a hreflang="ja" href="{{ translation.url }}">{{ translation.title | escape }}</a>
+            {% if translation.subtitle %}<small>{{ translation.subtitle | escape }}</small>{% endif %}
+          </div>
+        {% endif %}
+      </div>
     </div>
   {% endfor %}
 {% endif %}
